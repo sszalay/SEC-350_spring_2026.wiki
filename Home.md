@@ -2,6 +2,8 @@
 
 ## labs:
 
+* [LAB TEMPLATE](LAB-TEMPLATE)
+
 * [LAB 1.1 Routing and DMZ](LAB-1.1-Routing-and-DMZ)
 * [LAB 2](LAB-2)
 * [LAB 3](LAB-3)
