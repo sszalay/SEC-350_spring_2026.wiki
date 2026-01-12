@@ -1,8 +1,8 @@
 # welcome to the SEC-350_spring_2026 wiki!
 
-## labs:
-
 * [LAB TEMPLATE](LAB-TEMPLATE)
+
+## labs:
 
 * [LAB 1.1 Routing and DMZ](LAB-1.1-Routing-and-DMZ)
 * [LAB 2](LAB-2)
