@@ -1,6 +1,6 @@
 # welcome to the SEC-350_spring_2026 wiki!
 
-## Labs:
+## labs:
 
 * [LAB 1](LAB-1)
 * [LAB 2](LAB-2)
