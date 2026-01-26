@@ -14,3 +14,15 @@ First check the network device for rw01 and make sure it is connected to the WAN
 
 2.
 
+Next we need a new sudo user and to change the hostname. Run these commands:
+
+```
+sudo adduser scott
+sudo usermod -aG sudo scott
+sudo hostnamectl set-hostname rw01-scott
+```
+
+<img width="371" height="267" alt="Screenshot 2026-01-26 at 3 04 05 PM" src="https://github.com/user-attachments/assets/6c724c86-4f7d-4647-998c-82ffc949fecb" />
+
+3.
+
