@@ -6,3 +6,8 @@
 
 1.
 
+#### `rw01-scott`
+
+First check the network device for rw01 and make sure it is connected to the WAN.
+
+<img width="370" height="125" alt="Screenshot 2026-01-26 at 2 51 56 PM" src="https://github.com/user-attachments/assets/62c61c61-99c1-4762-836b-57811546ab28" />
