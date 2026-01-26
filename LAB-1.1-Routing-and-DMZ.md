@@ -54,3 +54,20 @@ First edit the hardware and add the two missing network devices. You should have
 
 6.
 
+Next we are going to set the hostname on fw01.
+
+```
+configure
+set system host-name fw01-scott
+commit
+save
+exit
+```
+
+<img width="629" height="290" alt="Screenshot 2026-01-26 at 4 17 11 PM" src="https://github.com/user-attachments/assets/4f34fcb8-36ad-4f43-9809-3e7db2bf3fc6" />
+
+Then run `exit` again and log back in so you have the new hostname.
+
+7.
+
+
