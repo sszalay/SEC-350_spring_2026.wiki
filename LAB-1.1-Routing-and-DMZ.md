@@ -42,5 +42,7 @@ For the first deliverable open the web browser and navigate to `champlain.edu`. 
 
 <img width="868" height="361" alt="Screenshot 2026-01-26 at 3 17 34 PM" src="https://github.com/user-attachments/assets/c4d15b08-27f8-4535-af0c-20b527867ba4" />
 
+#### *Configuring basic routing on fw01*
+
 5.
 
