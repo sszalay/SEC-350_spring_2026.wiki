@@ -5,6 +5,7 @@
 ## LAB STEPS & DELIVERABLES:
 
 #### *Configuring rw01-scott*
+***
 
 1.
 
