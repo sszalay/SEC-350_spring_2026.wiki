@@ -48,3 +48,9 @@ For the first deliverable open the web browser and navigate to `champlain.edu`. 
 
 5.
 
+First edit the hardware and add the two missing network devices. You should have WAN,DMZ, and LAN.
+
+<img width="549" height="89" alt="Screenshot 2026-01-26 at 4 08 49 PM" src="https://github.com/user-attachments/assets/84d76a1c-7eca-4344-a1ec-7074e1a266e3" />
+
+6.
+
