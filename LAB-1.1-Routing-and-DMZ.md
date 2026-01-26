@@ -28,12 +28,19 @@ sudo hostnamectl set-hostname rw01-scott
 
 Next we need to set our assigned static IP for rw01. You can run the command `nmtui` to edit this.
 
-<img width="331" height="190" alt="Screenshot 2026-01-26 at 3 08 19 PM" src="https://github.com/user-attachments/assets/abf3087d-68cd-4954-9618-44c2fe3770aa" />
+<img width="327" height="177" alt="Screenshot 2026-01-26 at 3 15 15 PM" src="https://github.com/user-attachments/assets/2c208fc6-31c1-442a-99cd-29678f8a2b90" />
 
-You can test to make sure it is set up with `ip a`
+You can test to make sure it is set up with `ip a`. Now is also a good point to reboot and log back into the new user you just made.
 
 <img width="441" height="205" alt="Screenshot 2026-01-26 at 3 11 03 PM" src="https://github.com/user-attachments/assets/5760ceb5-01c5-437d-9028-7e1e579d1bc2" />
 
 4.
 
+### Deliverable 1:
+
+For the first deliverable open the web browser and navigate to `champlain.edu`. If everything has been done right you should connect correctly.
+
+<img width="868" height="361" alt="Screenshot 2026-01-26 at 3 17 34 PM" src="https://github.com/user-attachments/assets/c4d15b08-27f8-4535-af0c-20b527867ba4" />
+
+5.
 
