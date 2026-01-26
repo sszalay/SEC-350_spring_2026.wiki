@@ -26,3 +26,10 @@ sudo hostnamectl set-hostname rw01-scott
 
 3.
 
+Next we need to set our assigned static IP for rw01. You can run the command `nmtui` to edit this.
+
+<img width="331" height="190" alt="Screenshot 2026-01-26 at 3 08 19 PM" src="https://github.com/user-attachments/assets/abf3087d-68cd-4954-9618-44c2fe3770aa" />
+
+4.
+
+
