@@ -6,7 +6,7 @@
 
 1.
 
-#### `rw01-scott`
+#### rw01-scott
 
 First check the network device for rw01 and make sure it is connected to the WAN.
 
