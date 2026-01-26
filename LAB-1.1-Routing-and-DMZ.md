@@ -1,4 +1,4 @@
-## LAB 1.1
+## LAB 1.1 Routing and DMZ
 
 *"extra information or network diagram"*
 
@@ -6,8 +6,3 @@
 
 1.
 
-2.
-
-3.
-
-...
