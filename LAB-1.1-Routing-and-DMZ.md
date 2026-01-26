@@ -4,9 +4,9 @@
 
 ## LAB STEPS & DELIVERABLES:
 
-1.
-
 #### *Configuring rw01-scott*
+
+1.
 
 First check the network device for rw01 and make sure it is connected to the WAN.
 
