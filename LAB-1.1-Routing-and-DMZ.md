@@ -196,3 +196,49 @@ Successful ping to `google.com`.
 
 #### *Configuring log01*
 
+First make sure that `log01` is on DMZ.
+
+<img width="533" height="282" alt="{54E13F9D-3405-49E2-A361-90EEFB7692AA}" src="https://github.com/user-attachments/assets/a2c9d430-ab96-4e64-8523-40e33a67a342" />
+
+19.
+
+Same as `web01` we need to setup the server the same way.
+
+```
+sudo adduser scott
+sudo usermod -aG wheel scott
+sudo passwd scott
+sudo hostnamectl set-hostname log01-scott
+```
+
+20.
+
+And set the assigned IP address, DNS, and default gateway.
+
+<img width="413" height="126" alt="{31F80729-9F40-415A-BD4B-6F80EDEFEFA0}" src="https://github.com/user-attachments/assets/b0ceb193-4e70-4741-836c-1afc81603eef" />
+
+21.
+
+### Deliverable 5:
+
+<img width="820" height="372" alt="{5BFD741C-99D2-469D-A2E4-38F1E280D931}" src="https://github.com/user-attachments/assets/4f27b98b-5d89-4166-b7f8-1d5396b0e883" />
+
+22.
+
+#### *Configuring httpd on web01*
+
+To install httpd run this command:
+
+```
+sudo yum install httpd -y
+```
+
+Then run these commands when it is installed.
+
+```
+sudo systemctl enable httpd
+sudo systemctl start httpd
+```
+
+23.
+
