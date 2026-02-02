@@ -149,6 +149,8 @@ Next we need to change the IP address and other networking settings. You can run
 
 #### *Configuring fw01 for NAT and DNS Forwarding on fw01*
 
+Go back on `fw01` and run these commands.
+
 ```
 configure
 set nat source rule 10 description "NAT FROM DMZ to WAN"
@@ -169,3 +171,4 @@ Successful ping to `8.8.8.8` but failed for `google.com`
 
 16.
 
+#### *Configuring fw01 for DNS forwarding*
