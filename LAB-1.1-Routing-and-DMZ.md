@@ -242,3 +242,39 @@ sudo systemctl start httpd
 
 23.
 
+#### *Configuring firewall on web01*
+
+To edit firewall rules on `web01` you need to use `firewall-cmd` aka `firewalld`. Here are the commands I ran.
+
+```
+sudo firewall-cmd --add-port=80/tcp --permanent
+sudo firewall-cmd --add-port=443/tcp --permanent
+sudo firewall-cmd --add-service=http --permanent
+sudo firewall-cmd --add-service=https --permanent
+sudo firewall-cmd --reload
+sudo firewall-cmd --list-all
+```
+
+24.
+
+#### *Testing httpd on web01 from rw01*
+
+On `rw01` go to the top right to edit connection. Then click on the IPv4 tab, and make a new route like this.
+
+<img width="271" height="111" alt="{76FCA5A3-1CD9-445E-8F89-46F11C9B70D9}" src="https://github.com/user-attachments/assets/329b0d66-48d1-4042-8b50-df26975b2671" />
+
+*Make sure to press ok and save!*
+
+25.
+
+### Deliverable 6:
+
+*If you can't connect to this make sure your reloaded firewall-cmd after adding the ports and services.*
+
+<img width="660" height="257" alt="{3A583273-35CE-4F33-AE37-6C9ED9B4E495}" src="https://github.com/user-attachments/assets/b5803831-9619-41db-a302-11211a129574" />
+
+26.
+
+#### *Configuring rsyslog services on log01*
+
+
