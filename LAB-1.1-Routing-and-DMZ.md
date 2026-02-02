@@ -126,3 +126,46 @@ First configure the network device so that `web01` is on the DMZ.
 
 12.
 
+Once on `web01` we need to create a new user, add them to wheel, change the new users password, and set a new hostname.
+
+```
+sudo adduser scott
+sudo usermod -aG wheel scott
+sudo passwd scott
+sudo hostnamectl set-hostname web01-scott
+```
+
+You can run `exit` when your done and log back in as the new user.
+
+13.
+
+Next we need to change the IP address and other networking settings. You can run `sudo nmtui` and edit the connection like this.
+
+<img width="449" height="101" alt="{0D8755B2-C542-47EC-A083-0BF41CBFFBEA}" src="https://github.com/user-attachments/assets/7bc0c31d-d1a0-4a9e-b0db-1e75e9e16f20" />
+
+*If you cannot ping the DMZ interface on fw01 then check nmtui and the fw01 interfaces to make sure everything was setup right.*
+
+14.
+
+#### *Configuring fw01 for NAT and DNS Forwarding on fw01*
+
+```
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface name eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+```
+
+15.
+
+### Deliverable 3:
+
+Successful ping to `8.8.8.8` but failed for `google.com`
+
+<img width="521" height="224" alt="{1B0DDD0C-9DBA-4A77-A238-471B65915C62}" src="https://github.com/user-attachments/assets/312f3e68-7467-4fb6-a649-1b539159de64" />
+
+16.
+
