@@ -194,3 +194,5 @@ Successful ping to `google.com`.
 
 18.
 
+#### *Configuring log01*
+
