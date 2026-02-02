@@ -120,3 +120,9 @@ Screenshot showing a successful ping to google.com.
 
 #### *Configuring web01*
 
+First configure the network device so that `web01` is on the DMZ.
+
+<img width="534" height="264" alt="{61AFCBD6-18F1-4627-9593-FBB47D32EACE}" src="https://github.com/user-attachments/assets/db12b07f-731c-4072-9ea3-c1557127c91e" />
+
+12.
+
