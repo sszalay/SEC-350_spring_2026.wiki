@@ -70,4 +70,51 @@ Then run `exit` again and log back in so you have the new hostname.
 
 7.
 
+Next we need to set descriptions for each of the interfaces.
+
+```
+configure
+set interfaces ethernet eth0 description SEC350-WAN
+commit
+save
+exit
+```
+
+It should look like this when your done.
+
+<img width="976" height="244" alt="{3999177B-40C6-4A88-ADF5-3AD9BB0DCCFD}" src="https://github.com/user-attachments/assets/101fa24a-a750-4032-b406-bf09ebd6509e" />
+
+8.
+
+Now we need to assign IP's for each of the interfaces. Run this command for each of the interfaces.
+
+```
+set interfaces ethernet ethX address IPADDRESS/MASK
+```
+
+<img width="1212" height="310" alt="{036DB7EB-EBD8-43C0-9916-E7772E40A00C}" src="https://github.com/user-attachments/assets/74486274-bea3-4269-9fa8-488609210d36" />
+
+9.
+
+Now we need to set the default gateway and the DNS.
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+```
+
+<img width="1097" height="262" alt="{D4E33E78-D76E-45EE-814D-9AC2D3B7D75A}" src="https://github.com/user-attachments/assets/abe450c2-0ca8-4d4b-b967-78f7144d5537" />
+
+10.
+
+### Deliverable 2:
+
+Screenshot showing a successful ping to google.com.
+
+<img width="1215" height="273" alt="{5B2D04D7-2F32-4BC8-A789-AF3CE3955070}" src="https://github.com/user-attachments/assets/570be6d5-23f2-47c5-9e5f-83bb69ec59d3" />
+
+11.
 
