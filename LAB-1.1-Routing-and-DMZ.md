@@ -172,3 +172,25 @@ Successful ping to `8.8.8.8` but failed for `google.com`
 16.
 
 #### *Configuring fw01 for DNS forwarding*
+
+Back on `fw01` run these commands.
+
+```
+configure
+set service dns forwarding listen-address 172.16.50.2
+set service dns forwarding allow-from 172.16.50.0/29
+set service dns forwarding system
+commit
+save
+```
+
+17.
+
+### Deliverable 4:
+
+Successful ping to `google.com`.
+
+<img width="702" height="144" alt="{48F117A6-A674-465A-94AA-1063A7FF2749}" src="https://github.com/user-attachments/assets/13009b24-1981-4b64-b166-87fd23f83748" />
+
+18.
+
