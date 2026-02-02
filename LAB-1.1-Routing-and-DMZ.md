@@ -118,3 +118,5 @@ Screenshot showing a successful ping to google.com.
 
 11.
 
+#### *Configuring web01*
+
