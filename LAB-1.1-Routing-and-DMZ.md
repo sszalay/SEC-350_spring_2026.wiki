@@ -277,4 +277,14 @@ On `rw01` go to the top right to edit connection. Then click on the IPv4 tab, an
 
 #### *Configuring rsyslog services on log01*
 
+On `log01` I ran these commands:
+
+```
+sudo firewall-cmd --add-port=514/tcp --permanent
+sudo firewall-cmd --add-port=514/udp --permanent
+sudo firewall-cmd --reload
+sudo firewall-cmd --list-all
+```
+
+27.
 
