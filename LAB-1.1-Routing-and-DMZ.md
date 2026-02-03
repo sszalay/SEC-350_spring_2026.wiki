@@ -331,3 +331,8 @@ Go back to `log01` and screenshot this.
 
 31.
 
+### Deliverable 8:
+
+Then go onto `rw01` and follow this ssh path: `rw01 > web01 > log01`. Then take a screenshot.
+
+<img width="593" height="264" alt="Screenshot 2026-02-03 at 11 59 07 AM" src="https://github.com/user-attachments/assets/15779b0e-cd83-455b-9499-757eeb121b63" />
