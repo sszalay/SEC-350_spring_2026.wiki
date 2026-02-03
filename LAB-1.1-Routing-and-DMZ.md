@@ -2,10 +2,6 @@
 
 <img width="583" height="533" alt="Screenshot 2026-01-26 at 2 32 11 PM" src="https://github.com/user-attachments/assets/5dce6b6c-2eda-4654-8a39-4485adb89f29" />
 
-### Deliverable 11:
-
-here
-
 ## LAB STEPS & DELIVERABLES:
 
 #### *Configuring rw01-scott*
@@ -340,3 +336,9 @@ Go back to `log01` and screenshot this.
 Then go onto `rw01` and follow this ssh path: `rw01 > web01 > log01`. Then take a screenshot.
 
 <img width="593" height="264" alt="Screenshot 2026-02-03 at 11 59 07 AM" src="https://github.com/user-attachments/assets/15779b0e-cd83-455b-9499-757eeb121b63" />
+
+32.
+
+### Deliverable 11:
+
+here
