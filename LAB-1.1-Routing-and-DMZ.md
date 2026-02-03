@@ -288,3 +288,5 @@ sudo firewall-cmd --list-all
 
 27.
 
+Still on `log01`. Open `/etc/rsyslog.conf`
+<img width="505" height="186" alt="Screenshot 2026-02-03 at 11 49 30 AM" src="https://github.com/user-attachments/assets/1ae305dc-eb8e-4a6f-9682-46f8a1a79b62" />
