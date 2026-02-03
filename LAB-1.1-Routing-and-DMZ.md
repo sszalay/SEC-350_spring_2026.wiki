@@ -288,5 +288,46 @@ sudo firewall-cmd --list-all
 
 27.
 
-Still on `log01`. Open `/etc/rsyslog.conf`
+Still on `log01`. Open `/etc/rsyslog.conf` and uncomment these two sections.
+
 <img width="505" height="186" alt="Screenshot 2026-02-03 at 11 49 30 AM" src="https://github.com/user-attachments/assets/1ae305dc-eb8e-4a6f-9682-46f8a1a79b62" />
+
+28.
+
+#### *Configuring rsyslog client on web01*
+
+Now go on `web01` and create the file: `/etc/rsyslog.d/sec350` with this inside:
+
+```
+user.notice @172.16.50.5
+```
+
+Save and close, then restart rsyslog on `web01`.
+
+29.
+
+#### *Test rsyslog messaging from web01 to log01*
+
+Go on `log01` go to `/var/log` and run this command.
+
+```
+tail -f messages
+```
+
+Then go on `web01` an run this:
+
+```
+sudo systemctl restart rsyslog
+logger -t test TESTFROMWEB01TOLOG01
+```
+
+30.
+
+### Deliverable 7:
+
+Go back to `log01` and screenshot this.
+
+<img width="748" height="221" alt="Screenshot 2026-02-03 at 11 56 42 AM" src="https://github.com/user-attachments/assets/d55c954a-8073-4841-bbeb-d3acc9cf2bd1" />
+
+31.
+
