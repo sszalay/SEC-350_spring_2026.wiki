@@ -158,7 +158,7 @@ cd /var/log/remote-syslog/web01
 cat 2026.02.16.sshd.log
 ```
 
-<img width="1012" height="375" alt="Screenshot 2026-02-16 at 3 12 58 PM" src="https://github.com/user-attachments/assets/06b904d2-a75f-49ed-a7ce-475d44b03f10" />
+<img width="1012" height="375" alt="Screenshot 2026-02-16 at 3 12 58 PM" src="https://github.com/user-attachments/assets/c672d830-311a-447f-a467-a6059d56176c" />
 
 9.
 
