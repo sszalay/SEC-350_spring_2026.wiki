@@ -68,6 +68,7 @@ Then set the IP, DNS, and Gateway. Also set the hostname.
 
 <img width="458" height="133" alt="{A1A35681-B675-4907-BB13-E95C79D2BEB0}" src="https://github.com/user-attachments/assets/1d95828d-4bc1-4206-8aeb-6599e2145683" />
 
+Now go onto `fw01-scott` as we need to set some rules for everything to work.
 
 
 
