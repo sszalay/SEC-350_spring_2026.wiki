@@ -131,6 +131,14 @@ curl -O https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.co
 
 #### *Web01: Logging Authorization Events*
 
+Add this line to `/etc/rsyslog.d/sec350.conf` on `web01`.
 
+```
+authpriv.* @172.16.50.5
+```
+
+<img width="301" height="80" alt="Screenshot 2026-02-16 at 2 51 26 PM" src="https://github.com/user-attachments/assets/09d8b786-89a8-4d68-b2c3-80792981ef50" />
+
+#### *rw01->ssh->web01*
 
 
