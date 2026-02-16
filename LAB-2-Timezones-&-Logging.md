@@ -82,6 +82,17 @@ commit
 save
 ```
 
+And then run these commands:
+
+```
+configure
+set service dns forwarding listen-address 172.16.150.2
+set service dns forwarding allow-from 172.16.150.0./24
+set service dns forwarding system
+commit 
+save
+```
+
 
 
 
