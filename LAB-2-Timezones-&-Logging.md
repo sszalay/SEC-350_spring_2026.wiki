@@ -62,6 +62,13 @@ sudo adduser scott
 sudo usermod -aG sudo scott
 ```
 
+Then set the IP, DNS, and Gateway. Also set the hostname.
+
+<img width="337" height="141" alt="{11A79088-F0AF-4CA8-B455-978311BE246E}" src="https://github.com/user-attachments/assets/8bd7bb8f-8175-4eb0-8fed-e16d7870a3fc" />
+
+<img width="458" height="133" alt="{A1A35681-B675-4907-BB13-E95C79D2BEB0}" src="https://github.com/user-attachments/assets/1d95828d-4bc1-4206-8aeb-6599e2145683" />
+
+
 
 
 
