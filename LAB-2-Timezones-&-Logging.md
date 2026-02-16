@@ -112,6 +112,14 @@ Comment these lines on `/etc/rsyslog.conf` on `log01`.
 
 #### *Custom rsyslog drop-in file*
 
+On log01 run these commands:
+
+```
+cd /etc/rsyslog.d
+curl -O https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
+```
+
+<img width="403" height="55" alt="Screenshot 2026-02-16 at 1 15 03 PM" src="https://github.com/user-attachments/assets/3997f4b9-88d6-4f3a-b57f-84de79a96f03" />
 
 
 
