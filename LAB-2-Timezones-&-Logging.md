@@ -139,6 +139,26 @@ authpriv.* @172.16.50.5
 
 <img width="301" height="80" alt="Screenshot 2026-02-16 at 2 51 26 PM" src="https://github.com/user-attachments/assets/09d8b786-89a8-4d68-b2c3-80792981ef50" />
 
+After doing this make sure to restart rsyslog.
+
+```
+sudo systemctl restart rsyslog
+```
+
 #### *rw01->ssh->web01*
 
+Try to ssh from `rw01` to `web01` but enter the wrong password. And do the same but wrong user. This will create logs on `log01`.
+
+### Deliverable 6:
+
+To get the screenshot below ssh from `mgmt01` to `log01` run these commands:
+
+```
+cd /var/log/remote-syslog/web01
+cat 2026.02.16.sshd.log
+```
+
+<img width="1012" height="375" alt="Screenshot 2026-02-16 at 3 12 58 PM" src="https://github.com/user-attachments/assets/06b904d2-a75f-49ed-a7ce-475d44b03f10" />
+
+9.
 
