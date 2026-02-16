@@ -123,6 +123,8 @@ curl -O https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.co
 
 #### *Restart rsyslog and test*
 
+### Deliverable 5:
+
 <img width="1645" height="391" alt="Screenshot 2026-02-16 at 1 26 16 PM" src="https://github.com/user-attachments/assets/c59e7f48-aa72-401d-a89d-9a1debd662f2" />
 
 8.
