@@ -102,8 +102,15 @@ My mgmt01 wasn't able to connect to the internet so I was unable to get CRD setu
 
 6.
 
+#### *log01: Log Organization*
 
+Comment these lines on `/etc/rsyslog.conf` on `log01`.
 
+<img width="621" height="196" alt="{12E2B399-BF0C-41DF-9864-CCF373306462}" src="https://github.com/user-attachments/assets/7d564e23-f9d9-4337-ae8d-c1d34c6259fc" />
+
+7.
+
+#### *Custom rsyslog drop-in file*
 
 
 
