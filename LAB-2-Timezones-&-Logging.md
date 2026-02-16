@@ -162,3 +162,5 @@ cat 2026.02.16.sshd.log
 
 9.
 
+#### *fw01: Logging Authorization Events*
+
