@@ -29,4 +29,8 @@ sudo cat /var/log/syslog | grep timingiseverything
 
 3.
 
+#### *Apply changes to web01 and log01*
+
+### Deliverable 2:
+
 
