@@ -41,3 +41,12 @@ Now do the same thing but this time on `web01-scott`. Here is what line you shou
 
 4.
 
+### Deliverable 3:
+
+Same as deliverable 2 do the same thing but this time on `log01-scott`.
+
+<img width="618" height="139" alt="{BA5313F5-F780-4A7B-A57A-0E51395A9A34}" src="https://github.com/user-attachments/assets/8963a683-7714-40fb-92cc-b85ec52c76c9" />
+
+5.
+
+
