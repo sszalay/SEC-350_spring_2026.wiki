@@ -129,7 +129,7 @@ curl -O https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.co
 
 8.
 
-
+#### *Web01: Logging Authorization Events*
 
 
 
