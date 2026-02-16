@@ -49,4 +49,22 @@ Same as deliverable 2 do the same thing but this time on `log01-scott`.
 
 5.
 
+#### *Set up mgmt01*
+
+Cable `mgmt01` to be on the LAN.
+
+<img width="515" height="153" alt="{88E983AE-7702-4D26-9E55-5F80034CECB1}" src="https://github.com/user-attachments/assets/a68f59d8-5f9d-4d38-ba63-4fb54316d69e" />
+
+Add a new sudo user.
+
+```
+sudo adduser scott
+sudo usermod -aG sudo scott
+```
+
+
+
+
+
+
 
