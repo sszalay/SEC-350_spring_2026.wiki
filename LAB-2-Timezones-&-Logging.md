@@ -33,4 +33,11 @@ sudo cat /var/log/syslog | grep timingiseverything
 
 ### Deliverable 2:
 
+Now do the same thing but this time on `web01-scott`. Here is what line you should comment out on `/etc/rsyslog.conf`.
+
+<img width="678" height="154" alt="{48079763-80A8-495D-8A91-4AE97CBADA23}" src="https://github.com/user-attachments/assets/a4c8afbd-e0e2-43ac-b0ae-0adb8e28b414" />
+
+<img width="642" height="103" alt="{DC9679C9-2789-4FC4-AADE-4B2AA1730282}" src="https://github.com/user-attachments/assets/16ad301b-5741-472a-9f29-7fdfee04b143" />
+
+4.
 
