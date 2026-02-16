@@ -27,6 +27,7 @@ sudo cat /var/log/syslog | grep timingiseverything
 
 <img width="592" height="108" alt="{A4FEBA95-81DB-4301-86AE-C3204D0CDD67}" src="https://github.com/user-attachments/assets/b6c6d8db-2202-44f1-8b19-2897b17cb15d" />
 
+
 3.
 
 #### *Apply changes to web01 and log01*
