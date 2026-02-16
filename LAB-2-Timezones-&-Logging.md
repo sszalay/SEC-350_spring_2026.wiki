@@ -70,6 +70,17 @@ Then set the IP, DNS, and Gateway. Also set the hostname.
 
 Now go onto `fw01-scott` as we need to set some rules for everything to work.
 
+First set of commands is:
+
+```
+configure
+set nat source rule 20 description "NAT FROM LAN TO DMZ"
+set nat source rule 20 outbound-interface name eth2
+set nat source rule 20 source address 172.16.150.0/24
+set nat source rule 20 translation address masquerade
+commit
+save
+```
 
 
 
