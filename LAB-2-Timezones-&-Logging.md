@@ -179,3 +179,13 @@ Then run `exit` until you are logged out. Then log back in but make sure that yo
 
 ### Deliverable 7:
 
+Make sure tree is installed on `log01` then run these commands:
+
+```
+sudo -i
+cd /var/log/remote-syslog
+tree
+cat fw01-scott/2026.02.17.login.log | grep failure
+```
+
+<img width="1283" height="673" alt="Screenshot 2026-02-17 at 10 27 02 AM" src="https://github.com/user-attachments/assets/0904879e-ac0b-4c11-9838-72091f01463b" />
