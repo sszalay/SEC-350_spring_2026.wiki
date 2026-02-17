@@ -1,6 +1,6 @@
 ## Lab 2 Timezones & Logging
 
-### Deliverable 9:
+### Deliverable 8:
 
 <img width="867" height="639" alt="Screenshot 2026-02-17 at 10 32 10 AM" src="https://github.com/user-attachments/assets/811dbbb8-163f-4396-94b8-d5aceabaad37" />
 
