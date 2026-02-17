@@ -164,3 +164,18 @@ cat 2026.02.16.sshd.log
 
 #### *fw01: Logging Authorization Events*
 
+Go onto `fw01` and run these commands:
+
+```
+configure
+set system syslog remote 172.16.50.5 facility authpriv level info
+commit
+save
+```
+
+Then run `exit` until you are logged out. Then log back in but make sure that you have at least one failed password attempt.
+
+10.
+
+### Deliverable 7:
+
