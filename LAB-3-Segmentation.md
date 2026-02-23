@@ -42,7 +42,7 @@ save
 
 ### Deliverable 1:
 
-
+<img width="453" height="270" alt="{CB1E4187-D333-4CCF-9889-EA8F5B10B71B}" src="https://github.com/user-attachments/assets/4be5e190-8055-4305-8a10-5bd16d968cbd" />
 
 ### Deliverable 2:
 
