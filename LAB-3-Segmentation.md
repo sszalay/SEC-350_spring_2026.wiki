@@ -85,4 +85,13 @@ commit
 save
 ```
 
+Now we need to set the gateway static route and dns server address like this.
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
+set system name-server 172.16.150.2
+commit
+save
+```
 
