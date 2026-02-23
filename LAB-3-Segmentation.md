@@ -56,6 +56,14 @@ Add and configure both interfaces for `fw-mgmt`. One should be on LAN and the ot
 
 <img width="564" height="71" alt="{2C08A4B9-7250-4B17-B497-E651B7F2D9A8}" src="https://github.com/user-attachments/assets/17a04f05-8d88-4762-81cb-23d00e7642e9" />
 
+Once on the `fw-mgmt` run these commands to change the hostname. Then reboot.
+
+```
+configure
+set system host-name fw-mgmt-scott
+commit
+save
+```
 
 
 
