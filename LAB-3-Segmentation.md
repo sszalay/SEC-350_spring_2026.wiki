@@ -129,3 +129,26 @@ Then make a new user and add them to the administrators group. After that you ca
 5.
 
 #### *RIP on FW1 and FW-MGMT* 
+
+On `fw01` run these commands:
+
+```
+configure
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+commit
+save
+```
+
+On `fw-mgmt` run these commands:
+
+```
+configure
+set protocols rip interface eth0
+set protocols rip network 172.16.200.0/29
+commit
+save
+```
+
+
+
