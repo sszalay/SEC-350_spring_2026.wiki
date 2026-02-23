@@ -75,5 +75,14 @@ commit
 save
 ```
 
+Then run these commands to set the assigned address to each of the interfaces.
+
+```
+configure
+set interfaces ethernet eth0 address 172.16.150.3/24
+set interfaces ethernet eth1 address 172.16.200.2/28
+commit
+save
+```
 
 
