@@ -126,4 +126,6 @@ Then make a new user and add them to the administrators group. After that you ca
 
 <img width="137" height="152" alt="Screenshot 2026-02-23 at 2 59 37 PM" src="https://github.com/user-attachments/assets/ca693cd5-0b47-419c-8804-a95c7908c6d7" />
 
+5.
 
+#### *RIP on FW1 and FW-MGMT* 
