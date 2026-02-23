@@ -217,6 +217,19 @@ Ping from `web01` to wazuh.
 
 ### Deliverable 7:
 
+To get all of these commands you run these commands:
+
+```
+touch commands.txt
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" >> commands.txt
+scp commands.txt scott@172.16.150.10:/home/scott
+```
+
+Then copy and paste it from chrome remote desktop into github.
+
+Do this for both firewalls.
+
+
 `fw01-scott`
 
 ```
