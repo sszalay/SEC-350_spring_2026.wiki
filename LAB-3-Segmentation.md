@@ -26,3 +26,11 @@ Then create a new user and add then to the Administrators group. After this you 
 
 2.
 
+#### *Update fw01 LAN Configuration*
+
+
+
+
+
+
+
