@@ -204,7 +204,15 @@ save
 ```
 
 ### Deliverable 5:
+
+SSH from `mgmt01` to `wazuh` and run a ping an tracepath.
+
 <img width="661" height="359" alt="Screenshot 2026-02-23 at 4 34 30 PM" src="https://github.com/user-attachments/assets/8142dd76-5a3b-4bfe-bbb4-5e690ba4c70d" />
 
+### Deliverable 6:
+
+Ping from `web01` to wazuh.
+
+<img width="418" height="128" alt="Screenshot 2026-02-23 at 4 36 18 PM" src="https://github.com/user-attachments/assets/13e89337-e7fb-4a52-96e0-19e216e42810" />
 
 
