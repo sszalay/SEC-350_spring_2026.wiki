@@ -176,7 +176,9 @@ sudo usermod -aG sudo scott
 sudo hostnamectl set-hostname wazuh-scott
 ```
 
+cd to `/etc/netplan` inside this directory will be a `.yaml` file called `50-cloud-init.yaml` this is the netplan config file. Assign you IP gateway, and DNS. then when your done run `sudo netplan apply`.
 
+<img width="279" height="170" alt="Screenshot 2026-02-23 at 4 10 16 PM" src="https://github.com/user-attachments/assets/5bf37be5-3a0a-48c0-86aa-e9d8629d2dcf" />
 
 
 
