@@ -118,3 +118,12 @@ Once on `mgmt02` assign the IP, gateway, and DNS.
 
 <img width="297" height="215" alt="Screenshot 2026-02-23 at 2 56 20 PM" src="https://github.com/user-attachments/assets/69e83827-b65f-4d1b-8182-784973baa5e5" />
 
+Change the hostname but wait to reboot later.
+
+<img width="318" height="138" alt="Screenshot 2026-02-23 at 2 57 42 PM" src="https://github.com/user-attachments/assets/9bc540ec-533a-49db-9cba-e51c0690178d" />
+
+Then make a new user and add them to the administrators group. After that you can restart and log back in as the new user.
+
+<img width="137" height="152" alt="Screenshot 2026-02-23 at 2 59 37 PM" src="https://github.com/user-attachments/assets/ca693cd5-0b47-419c-8804-a95c7908c6d7" />
+
+
