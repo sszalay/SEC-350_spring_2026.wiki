@@ -184,6 +184,21 @@ cd to `/etc/netplan` inside this directory will be a `.yaml` file called `50-clo
 
 <img width="562" height="311" alt="Screenshot 2026-02-23 at 4 13 34 PM" src="https://github.com/user-attachments/assets/46966627-b8e6-496a-ba54-56c2e2d7389a" />
 
+8.
 
+#### *Update client logging configurations*
 
+Hop on to web01 and cd to `/etc/rsyslog.d` and run:
 
+```
+sudo rm sec350.conf
+```
+
+Then on `fw01` run this command:
+
+```
+configure
+delete system syslog remote 172.16.50.5 facility authpriv level info
+commit
+save
+```
