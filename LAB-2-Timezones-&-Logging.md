@@ -98,7 +98,7 @@ save
 
 ### Deliverable 4:
 
-My mgmt01 wasn't able to connect to the internet so I was unable to get CRD setup.
+My mgmt01 wasn't able to connect to the internet so I was unable to get CRD setup. (I GOT MGMT TO CONNECT TO THE INTERNET. MAKE SURE WHEN YOU SET NAT SOURCE RULES THAT THE OUTBOUND INTERFACE IS ETH0)
 
 <img width="494" height="177" alt="{4D00C483-DEF5-455F-A23C-3E52F0C6B654}" src="https://github.com/user-attachments/assets/b31c23f3-7f2e-49b6-bdd1-79791327234c" />
 
