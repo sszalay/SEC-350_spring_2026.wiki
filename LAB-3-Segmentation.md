@@ -20,7 +20,7 @@ Also change the hostname.
 
 <img width="239" height="181" alt="{E03C6A77-E3CD-4FE9-9A99-4C47819A504C}" src="https://github.com/user-attachments/assets/c0dcdd1f-8a32-4ed3-96a7-598ebac6bf84" />
 
-Then create a new user and add then to the Administrators group.
+Then create a new user and add then to the Administrators group. After this you can reboot and login as the new user.
 
 <img width="159" height="130" alt="{91D3D50A-08B1-4FF9-B827-DEF8626B206B}" src="https://github.com/user-attachments/assets/a7cc1e47-f008-48fa-a5b8-ddce961e7a7f" />
 
