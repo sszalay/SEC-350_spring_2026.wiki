@@ -168,3 +168,16 @@ Cable `wazuh` to be on MGMT.
 
 <img width="402" height="35" alt="Screenshot 2026-02-23 at 3 54 18 PM" src="https://github.com/user-attachments/assets/8fcadfd9-1a01-409a-a17e-4e633a835cc7" />
 
+Create a new sudo user and change the hostname.
+
+```
+sudo adduser scott
+sudo usermod -aG sudo scott
+sudo hostnamectl set-hostname wazuh-scott
+```
+
+
+
+
+
+
