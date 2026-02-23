@@ -154,4 +154,8 @@ save
 
 <img width="976" height="587" alt="Screenshot 2026-02-23 at 3 37 49 PM" src="https://github.com/user-attachments/assets/e47bff2b-eeac-4c1d-9bcb-9c6afade7983" />
 
+6.
+
+#### *Shutdown log01*
+
 
