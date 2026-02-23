@@ -6,7 +6,7 @@
 
 * [LAB 1.1 Routing and DMZ](LAB-1.1-Routing-and-DMZ)
 * [LAB 2 Timezones & Logging](LAB-2-Timezones-&-Logging)
-* [LAB 3](LAB-3)
+* [LAB 3 Segmentation](LAB-3-Segmentation)
 * [LAB 4](LAB-4)
 * [LAB 5](LAB-5)
 * [LAB 6](LAB-6)
