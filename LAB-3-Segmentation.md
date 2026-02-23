@@ -106,4 +106,11 @@ commit
 save
 ```
 
+4.
+
+#### *Configure mgmt02*
+
+Make sure that `mgmt02` is cable to MGMT.
+
+<img width="402" height="61" alt="Screenshot 2026-02-23 at 2 49 49 PM" src="https://github.com/user-attachments/assets/65e8a334-90ab-4a47-bf33-a1c40957a9a0" />
 
