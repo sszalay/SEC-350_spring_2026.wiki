@@ -202,3 +202,9 @@ delete system syslog remote 172.16.50.5 facility authpriv level info
 commit
 save
 ```
+
+### Deliverable 5:
+<img width="661" height="359" alt="Screenshot 2026-02-23 at 4 34 30 PM" src="https://github.com/user-attachments/assets/8142dd76-5a3b-4bfe-bbb4-5e690ba4c70d" />
+
+
+
