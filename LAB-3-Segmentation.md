@@ -163,3 +163,5 @@ Power off the `log01` server as we will no longer need it.
 7.
 
 #### *Configure server Wazuh*
+<img width="402" height="35" alt="Screenshot 2026-02-23 at 3 54 18 PM" src="https://github.com/user-attachments/assets/8fcadfd9-1a01-409a-a17e-4e633a835cc7" />
+
