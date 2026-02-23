@@ -180,6 +180,10 @@ cd to `/etc/netplan` inside this directory will be a `.yaml` file called `50-clo
 
 <img width="279" height="170" alt="Screenshot 2026-02-23 at 4 10 16 PM" src="https://github.com/user-attachments/assets/5bf37be5-3a0a-48c0-86aa-e9d8629d2dcf" />
 
+### Deliverable 4:
+
+<img width="562" height="311" alt="Screenshot 2026-02-23 at 4 13 34 PM" src="https://github.com/user-attachments/assets/46966627-b8e6-496a-ba54-56c2e2d7389a" />
+
 
 
 
