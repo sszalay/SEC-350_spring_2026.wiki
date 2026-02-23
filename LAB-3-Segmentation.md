@@ -113,4 +113,5 @@ save
 Make sure that `mgmt02` is cable to MGMT.
 
 <img width="402" height="61" alt="Screenshot 2026-02-23 at 2 49 49 PM" src="https://github.com/user-attachments/assets/65e8a334-90ab-4a47-bf33-a1c40957a9a0" />
+<img width="297" height="215" alt="Screenshot 2026-02-23 at 2 56 20 PM" src="https://github.com/user-attachments/assets/69e83827-b65f-4d1b-8182-784973baa5e5" />
 
