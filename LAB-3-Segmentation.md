@@ -158,4 +158,8 @@ save
 
 #### *Shutdown log01*
 
+Power off the `log01` server as we will no longer need it.
 
+7.
+
+#### *Configure server Wazuh*
