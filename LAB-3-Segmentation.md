@@ -48,6 +48,14 @@ save
 
 <img width="705" height="451" alt="{A44289CB-6B57-4C6C-B5C8-4C86CA6441D6}" src="https://github.com/user-attachments/assets/3411354b-656e-4752-a1ed-e7e2dfda54cf" />
 
+3.
+
+#### *Configure fw-mgmt*
+
+Add and configure both interfaces for `fw-mgmt`. One should be on LAN and the other on MGMT.
+
+<img width="564" height="71" alt="{2C08A4B9-7250-4B17-B497-E651B7F2D9A8}" src="https://github.com/user-attachments/assets/17a04f05-8d88-4762-81cb-23d00e7642e9" />
+
 
 
 
