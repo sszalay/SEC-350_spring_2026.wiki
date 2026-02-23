@@ -70,7 +70,7 @@ Next run these commands to add a description for each interface.
 ```
 configure
 set interfaces ethernet eth0 description SEC350-LANN
-set interfaces ethernet eth1 description SEC350-DMZ
+set interfaces ethernet eth1 description SEC350-MGMT
 commit
 save
 ```
@@ -94,4 +94,5 @@ set system name-server 172.16.150.2
 commit
 save
 ```
+
 
