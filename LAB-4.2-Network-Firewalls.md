@@ -18,6 +18,8 @@ web01 can ping wazuh
 
 ```
 
+After going through all of the pre reqs I failed none. Time to start the lab.
+
 
 
 
