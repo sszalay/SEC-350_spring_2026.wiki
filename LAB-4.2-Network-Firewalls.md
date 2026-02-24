@@ -20,7 +20,23 @@ web01 can ping wazuh
 
 After going through all of the pre reqs I failed none. Time to start the lab.
 
+2.
 
+#### *Configuring fw01*
+
+On `fw01` run these commands;
+
+```
+configure
+set firewall zone WAN
+set firewall zone DMZ
+set firewall zone LAN
+set firewall zone WAN member interface eth0
+set firewall zone DMZ member interface eth1
+set firewall zone LAN member interface eth2
+commit
+save
+```
 
 
 
