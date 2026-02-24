@@ -58,7 +58,14 @@ After it installs you can run these commands to enable and start the agent:
 sudo systemctl status wazuh-agent
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
+sudo systemctl daemon-reload
 ```
+
+### Deliverable 2:
+
+<img width="918" height="702" alt="{C98E5DFC-A37F-4C2B-84F3-280886294103}" src="https://github.com/user-attachments/assets/b9191dfb-b2ff-434d-a268-30135cfdb383" />
+
+3.
 
 
 
