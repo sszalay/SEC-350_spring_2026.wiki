@@ -56,6 +56,10 @@ commit
 save
 ```
 
+Then on `rw01` try to ping `web01` this should fail.
+
+<img width="709" height="194" alt="{805B559E-94DB-4148-AF5E-D493507655F4}" src="https://github.com/user-attachments/assets/1e307147-2a72-4280-b526-34b37b15dd71" />
+
 
 
 
