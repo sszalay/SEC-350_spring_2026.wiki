@@ -65,7 +65,12 @@ sudo systemctl daemon-reload
 
 <img width="918" height="702" alt="{C98E5DFC-A37F-4C2B-84F3-280886294103}" src="https://github.com/user-attachments/assets/b9191dfb-b2ff-434d-a268-30135cfdb383" />
 
-3.
+### Deliverable 3:
+
+Try to ssh to `web01` with an invalid user and screenshot wazuhs alert for this login attempt:
+
+<img width="771" height="612" alt="{35448FEF-6399-4F76-8123-E25A83C65EC9}" src="https://github.com/user-attachments/assets/b4b86060-ac8d-45cf-9abf-278ca7d5d47f" />
+
 
 
 
