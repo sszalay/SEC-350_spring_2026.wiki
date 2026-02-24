@@ -22,6 +22,24 @@ Search `https://172.16.200.10` and login:
 
 <img width="761" height="605" alt="{4D0427E9-A4C8-4B8A-AFF4-FFF36561B743}" src="https://github.com/user-attachments/assets/10294f85-20b6-4515-8e20-2edc64f966dd" />
 
+2.
+
+#### *Wazuh/OSSEC Agent on web01*
+
+At the top click `Wazuh > Management > Groups`. Then click `add new group` and create a new group called linux.
+
+<img width="317" height="218" alt="{04423E21-497E-466A-BD62-C6E93460FF84}" src="https://github.com/user-attachments/assets/f3896c2a-0eca-4d62-88b2-3c24403df957" />
+
+Then click `Wazuh > Agents`. Then input these settings:
+
+```
+Red Hat / CentOS
+CentOS6 or higher
+x86_64
+172.16.200.10
+linux
+```
+
 
 
 
