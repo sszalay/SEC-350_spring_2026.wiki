@@ -77,14 +77,22 @@ tail -f /var/log/messages.1 | grep WAN
 On `fw01` run these commands:
 
 ```
-set firewall name WAN-to-DMZ rule 10 action 'accept'
-set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
-set firewall name WAN-to-DMZ rule 10 destination port 80
-set firewall name WAN-to-DMZ rule 10 protocol tcp
-set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+configure
+set firewall ipv4 name WAN-to-DMZ rule 10 action accept
+set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80
+set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp
+set firewall ipv4 name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+set firewall ipv4 name WAN-to-DMZ rule 1 action accept
+set firewall ipv4 name WAN-to-DMZ rule 1 state established
 commit
 save
 ```
+
+Test a connection to `web01` this should still fail.
+
+<img width="565" height="148" alt="{0D2E92F1-98B8-4B4A-B262-A9FAF822A015}" src="https://github.com/user-attachments/assets/c28c4c38-271e-4a97-903b-ad512ece74c4" />
+
 
 
 
