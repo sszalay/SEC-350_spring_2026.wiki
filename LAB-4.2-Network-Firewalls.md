@@ -38,6 +38,23 @@ commit
 save
 ```
 
+3.
+
+#### *Creating default drop and log rules across fw01*
+
+Still on `fw01` run these commands:
+
+```
+configure
+set firewall ipv4 name WAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-WAN default-action drop
+set firewall ipv4 name WAN-to-DMZ default-log 
+set firewall ipv4 name DMZ-to-WAN default-log
+set firewall zone WAN from DMZ firewall name DMZ-to-WAN 
+set firewall zone DMZ from WAN firewall name WAN-to-DMZ 
+commit
+save
+```
 
 
 
