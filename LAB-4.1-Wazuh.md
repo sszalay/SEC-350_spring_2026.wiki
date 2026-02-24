@@ -16,6 +16,8 @@ curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-in
 
 Once it finishes installing it will give you the default login creds:
 
+Search `https://172.16.200.10` and login:
+
 ### Deliverable 1:
 
 <img width="761" height="605" alt="{4D0427E9-A4C8-4B8A-AFF4-FFF36561B743}" src="https://github.com/user-attachments/assets/10294f85-20b6-4515-8e20-2edc64f966dd" />
