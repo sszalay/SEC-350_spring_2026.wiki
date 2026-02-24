@@ -93,7 +93,19 @@ Test a connection to `web01` this should still fail.
 
 <img width="565" height="148" alt="{0D2E92F1-98B8-4B4A-B262-A9FAF822A015}" src="https://github.com/user-attachments/assets/c28c4c38-271e-4a97-903b-ad512ece74c4" />
 
+5.
 
+#### *Allowing established connections back out again*
+
+Still on `fw01` run this commands:
+
+```
+configure
+set firewall ipv4 name DMZ-to-WAN rule 1 action accept
+set firewall ipv4 name DMZ-to-WAN rule 1 state established
+commit
+save
+```
 
 
 
