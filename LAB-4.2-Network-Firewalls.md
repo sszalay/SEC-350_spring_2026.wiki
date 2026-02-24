@@ -60,6 +60,28 @@ Then on `rw01` try to ping `web01` this should fail.
 
 <img width="709" height="194" alt="{805B559E-94DB-4148-AF5E-D493507655F4}" src="https://github.com/user-attachments/assets/1e307147-2a72-4280-b526-34b37b15dd71" />
 
+On `fw01` you can run this command to view the log.
+
+```
+tail -f /var/log/messages.1 | grep WAN
+```
+
+### Deliverable 1:
+
+<img width="800" height="245" alt="{A127671F-7B25-4FCA-8813-A3FD2C744390}" src="https://github.com/user-attachments/assets/00bb8178-f1e9-4fac-9ece-5a4bac535a66" />
+
+4.
+
+#### *Allow http inbound*
+
+
+
+
+
+
+
+
+
 
 
 
