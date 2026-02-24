@@ -6,3 +6,14 @@
 
 1.
 
+#### *Installation*
+
+Open `mgmt01` with chrome remote desktop and ssh to `wazuh` then copy and paste this command onto wazuh:
+
+```
+curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i
+```
+
+
+
+
