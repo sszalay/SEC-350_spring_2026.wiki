@@ -111,6 +111,10 @@ save
 
 <img width="912" height="728" alt="{EAA1938B-2AA3-43FD-99D7-5FD62882704F}" src="https://github.com/user-attachments/assets/ac192179-6362-48bb-b4ce-fa4781fcac7c" />
 
+6.
+
+#### *DMZ and LAN Traffic Firewalls*
+
 
 
 
