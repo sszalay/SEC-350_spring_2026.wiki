@@ -180,6 +180,7 @@ Now run these commands next:
 
 ```
 configure
+set firewall ipv4 name LAN-to-WAN default-action drop
 set firewall ipv4 name LAN-to-WAN default-log
 set firewall ipv4 name LAN-to-WAN rule 1 action accept
 set firewall zone WAN from LAN firewall name LAN-to-WAN
@@ -202,6 +203,7 @@ Next run these commands:
 ```
 configure
 set firewall ipv4 name WAN-to-LAN default-action drop
+set firewall ipv4 name WAN-to-LAN default-log
 set firewall ipv4 name WAN-to-LAN rule 10 state established
 set firewall ipv4 name WAN-to-LAN rule 10 action accept
 set firewall ipv4 name WAN-to-LAN rule 10 state related
@@ -210,6 +212,9 @@ commit
 save
 ```
 
+Should look like this:
+
+<img width="702" height="204" alt="{49716EEE-0234-4CD6-9695-5FF18AB54D15}" src="https://github.com/user-attachments/assets/0e0c5135-041d-477e-a2dc-ad2902658132" />
 
 
 
