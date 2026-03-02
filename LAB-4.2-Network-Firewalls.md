@@ -226,5 +226,28 @@ Browser to champlain on `wks01`.
 
 #### *Configure LAN to DMZ Firewall*
 
+We need to go back to `fw01` and set these rules:
 
+```
+configure
+
+set firewall ipv4 name LAN-to-DMZ rule 10 action accept
+set firewall ipv4 name LAN-to-DMZ rule 10 source address 172.16.150.0/24
+set firewall ipv4 name LAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall ipv4 name LAN-to-DMZ rule 10 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 10 destination port 80,443
+
+set firewall ipv4 name LAN-to-DMZ rule 20 action accept
+set firewall ipv4 name LAN-to-DMZ rule 20 source address 172.16.150.10
+set firewall ipv4 name LAN-to-DMZ rule 20 destination address 172.16.50.0/29
+set firewall ipv4 name LAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name LAN-to-DMZ rule 20 protocol tcp
+
+set firewall ipv4 name DMZ-to-LAN rule 1 action accept
+set firewall ipv4 name DMZ-to-LAN rule 1 state establish enable
+set firewall ipv4 name DMZ-to-LAN rule 1 state related enable
+
+commit
+save
+```
 
