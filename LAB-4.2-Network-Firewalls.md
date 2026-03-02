@@ -160,11 +160,16 @@ configure
 set firewall ipv4 name DMZ-to-LAN rule 10 action accept
 set firewall ipv4 name DMZ-to-LAN rule 10 destination address 172.16.200.10
 set firewall ipv4 name DMZ-to-LAN rule 10 destination port 1514,1515
+set firewall ipv4 name DMZ-to-LAN rule 10 description "Wazuh agent comms with Wazuh server"
 set firewall ipv4 name DMZ-to-LAN rule 10 protocol tcp
 set firewall ipv4 name LAN-to-DMZ rule 1 action accept
 set firewall ipv4 name LAN-to-DMZ rule 1 state established
 commit
 save
 ```
+
+It should look like this:
+
+<img width="802" height="263" alt="{26F455DB-E71F-401C-8FCC-D2E3544C1976}" src="https://github.com/user-attachments/assets/b0a4ebe4-a35f-488f-ade1-3d316ed3e0ee" />
 
 
