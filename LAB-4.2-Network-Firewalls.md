@@ -186,3 +186,31 @@ set firewall zone WAN from LAN firewall name LAN-to-WAN
 commit
 save
 ```
+
+### Deliverable 4:
+
+This is a screenshot of the rule 1 for LAN-to-DMZ
+
+<img width="697" height="215" alt="{A527ED9C-DB74-4C49-B2FB-8B66454F7A69}" src="https://github.com/user-attachments/assets/c31bba49-b14b-4cc2-b190-43d01e790bbd" />
+
+10.
+
+#### *Configure LAN-TO-WAN Firewall*
+
+Next run these commands:
+
+```
+configure
+set firewall ipv4 name WAN-to-LAN default-action drop
+set firewall ipv4 name WAN-to-LAN rule 10 state established
+set firewall ipv4 name WAN-to-LAN rule 10 action accept
+set firewall ipv4 name WAN-to-LAN rule 10 state related
+set firewall zone LAN from WAN firewall name WAN-to-LAN
+commit
+save
+```
+
+
+
+
+
