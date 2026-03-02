@@ -265,6 +265,8 @@ Then try to ssh from `mgmt01` to `web01` with a fake username like this:
 
 ### Deliverable 7:
 
+If you forget the default pass for wazuh run this on the host `sudo tar -O -xvf wazuh-install-files.tar wazuh-install-files/wazuh-passwords.txt`
+
 <img width="873" height="542" alt="{C013EAA7-FD84-487E-8EBA-C55AC50EBBAD}" src="https://github.com/user-attachments/assets/ec01ac96-2e15-4754-92a2-ed30484a1ebe" />
 
 13.
