@@ -283,6 +283,20 @@ configure
 set firewall zone LAN member interface eth0
 set firewall zone MGMT member interface eth1
 
+set firewall ipv4 name LAN-to-MGMT default-action drop
+set firewall ipv4 name LAN-to-MGMT enable-default-log
+set firewall ipv4 name LAN-to-MGMT rule 1 action accept
+set firewall ipv4 name LAN-to-MGMT rule 1 state established enable
+set firewall ipv4 name LAN-to-MGMT rule 10 action accept
+set firewall ipv4 name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-MGMT rule 10 protocol TCP
+set firewall ipv4 name LAN-to-MGMT rule 10 destination port 1514,1515
+set firewall ipv4 name LAN-to-MGMT rule 20 action accept
+set firewall ipv4 name LAN-to-MGMT rule 20 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-MGMT rule 20 destination port 443
+set firewall ipv4 name LAN-to-MGMT rule 20 protocol tcp
+set firewall zone MGMT from LAN firewall name LAN-to-MGMT
+
 
 
 commit
