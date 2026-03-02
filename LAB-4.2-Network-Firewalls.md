@@ -297,7 +297,15 @@ set firewall ipv4 name LAN-to-MGMT rule 20 destination port 443
 set firewall ipv4 name LAN-to-MGMT rule 20 protocol tcp
 set firewall zone MGMT from LAN firewall name LAN-to-MGMT
 
-
+set firewall ipv4 name MGMT-to-LAN default-action drop
+set firewall ipv4 name MGMT-to-LAN enable-default-log
+set firewall ipv4 name MGMT-to-LAN rule 1 action accept
+set firewall ipv4 name MGMT-to-LAN rule 1 state established enable
+set firewall ipv4 name MGMT-to-LAN rule 10 action accept
+set firewall ipv4 name MGMT-to-LAN rule 10 destination address 172.16.150.0/24
+set firewall ipv4 name MGMT-to-LAN rule 20 action accept
+set firewall ipv4 name MGMT-to-LAN rule 20 destination address 172.16.50.0/29
+set firewall zone LAN from MGMT firewall name MGMT-to-LAN
 
 commit
 save
