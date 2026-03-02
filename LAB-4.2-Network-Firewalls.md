@@ -172,4 +172,17 @@ It should look like this:
 
 <img width="802" height="263" alt="{26F455DB-E71F-401C-8FCC-D2E3544C1976}" src="https://github.com/user-attachments/assets/b0a4ebe4-a35f-488f-ade1-3d316ed3e0ee" />
 
+9.
 
+#### *Allowing established Wazuh traffic back*
+
+Now run these commands next:
+
+```
+configure
+set firewall ipv4 name LAN-to-WAN default-log
+set firewall ipv4 name LAN-to-WAN rule 1 action accept
+set firewall zone WAN from LAN firewall name LAN-to-WAN
+commit
+save
+```
