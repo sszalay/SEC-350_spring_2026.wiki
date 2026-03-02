@@ -265,6 +265,11 @@ Then try to ssh from `mgmt01` to `web01` with a fake username like this:
 
 ### Deliverable 7:
 
+<img width="873" height="542" alt="{C013EAA7-FD84-487E-8EBA-C55AC50EBBAD}" src="https://github.com/user-attachments/assets/ec01ac96-2e15-4754-92a2-ed30484a1ebe" />
+
+13.
+
+#### *Configuring fw-mgmt*
 
 
 
