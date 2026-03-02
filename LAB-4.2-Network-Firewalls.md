@@ -313,6 +313,18 @@ save
 
 ### Deliverable 8:
 
+Run these commands:
+
+```
+wget http://172.16.50.3
+ping 172.16.150.10
+ping champlain.edu
+```
+
+*Couldn't get the wget to work*
+
+<img width="550" height="533" alt="{27DB1C4B-2B93-4EA2-AC40-AF6C3F4C1FF6}" src="https://github.com/user-attachments/assets/1571a141-4eed-4d88-8bbf-4de9ab5b9479" />
+
 ### Deliverable 9:
 
 <img width="524" height="586" alt="{9794C56F-6A28-4D96-8354-AF3CBEB0D982}" src="https://github.com/user-attachments/assets/f039733f-a679-4672-a558-98843c8c6a0c" />
