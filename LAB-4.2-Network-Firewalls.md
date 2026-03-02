@@ -153,6 +153,18 @@ cat /var/log/messages.1 | grep 1515 | head -1
 
 #### *Allow Wazuh agent communications*
 
+Now on `fw01` run these commands:
 
+```
+configure
+set firewall ipv4 name DMZ-to-LAN rule 10 action accept
+set firewall ipv4 name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall ipv4 name DMZ-to-LAN rule 10 destination port 1514,1515
+set firewall ipv4 name DMZ-to-LAN rule 10 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 1 action accept
+set firewall ipv4 name LAN-to-DMZ rule 1 state established
+commit
+save
+```
 
 
