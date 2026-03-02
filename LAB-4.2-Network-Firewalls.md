@@ -137,6 +137,9 @@ They should look like this:
 
 #### *Wassup with Wazuh?*
 
+### Deliverable 3:
+
+<img width="1033" height="266" alt="{10DA05CE-BFDF-460C-AE02-5A3E4DC079CB}" src="https://github.com/user-attachments/assets/f24f0ee4-2983-4afb-a58d-2625ff831de0" />
 
 
 
