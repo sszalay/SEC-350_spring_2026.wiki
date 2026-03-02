@@ -139,10 +139,19 @@ They should look like this:
 
 ### Deliverable 3:
 
+Run these commands:
+
+```
+cat /var/log/messages.1 | grep 1514 | head -1
+cat /var/log/messages.1 | grep 1515 | head -1
+```
+
 <img width="1033" height="266" alt="{10DA05CE-BFDF-460C-AE02-5A3E4DC079CB}" src="https://github.com/user-attachments/assets/f24f0ee4-2983-4afb-a58d-2625ff831de0" />
 
 
+8.
 
+#### *Allow Wazuh agent communications*
 
 
 
