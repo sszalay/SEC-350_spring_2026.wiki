@@ -129,6 +129,14 @@ commit
 save
 ```
 
+They should look like this:
+
+<img width="732" height="361" alt="{F4C3775C-552E-4211-AB6C-61215748DEEE}" src="https://github.com/user-attachments/assets/e851f0f6-6a94-47b1-a7ff-9baa2075770f" />
+
+7.
+
+#### *Wassup with Wazuh?*
+
 
 
 
