@@ -196,7 +196,7 @@ This is a screenshot of the rule 1 for LAN-to-DMZ
 
 10.
 
-#### *Configure LAN-TO-WAN Firewall*
+#### *Configure LAN-TO-WAN Firewall & Configure WAN-TO-LAN Firewall*
 
 Next run these commands:
 
@@ -216,6 +216,15 @@ Should look like this:
 
 <img width="702" height="204" alt="{49716EEE-0234-4CD6-9695-5FF18AB54D15}" src="https://github.com/user-attachments/assets/0e0c5135-041d-477e-a2dc-ad2902658132" />
 
+### Deliverable 5:
+
+Browser to champlain on `wks01`.
+
+<img width="724" height="313" alt="{92D5C249-AE11-42A2-9E5E-9B0CCCC72018}" src="https://github.com/user-attachments/assets/8a57743f-e998-4eb0-95ed-7d691b7d81b0" />
+
+11.
+
+#### *Configure LAN to DMZ Firewall*
 
 
 
