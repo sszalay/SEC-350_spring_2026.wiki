@@ -244,8 +244,8 @@ set firewall ipv4 name LAN-to-DMZ rule 20 destination port 22
 set firewall ipv4 name LAN-to-DMZ rule 20 protocol tcp
 
 set firewall ipv4 name DMZ-to-LAN rule 1 action accept
-set firewall ipv4 name DMZ-to-LAN rule 1 state establish enable
-set firewall ipv4 name DMZ-to-LAN rule 1 state related enable
+set firewall ipv4 name DMZ-to-LAN rule 1 state established
+set firewall ipv4 name DMZ-to-LAN rule 1 state related
 
 commit
 save
