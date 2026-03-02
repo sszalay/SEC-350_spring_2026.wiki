@@ -273,7 +273,21 @@ If you forget the default pass for wazuh run this on the host `sudo tar -O -xvf 
 
 #### *Configuring fw-mgmt*
 
+Now that I done with `fw01` we need to set rules on `fw-mgmt`
 
+Run these commands on `fw-mgmt`:
+
+```
+configure
+
+set firewall zone LAN member interface eth0
+set firewall zone MGMT member interface eth1
+
+
+
+commit
+save
+```
 
 
 
