@@ -264,3 +264,9 @@ Then try to ssh from `mgmt01` to `web01` with a fake username like this:
 <img width="783" height="258" alt="{9FEA4DFC-02D1-4413-8A37-F115BA8A9D22}" src="https://github.com/user-attachments/assets/e6c5c7b8-0634-47d7-9fb7-f6ef7d287417" />
 
 ### Deliverable 7:
+
+
+
+
+
+
