@@ -251,3 +251,16 @@ commit
 save
 ```
 
+12.
+
+#### *DMZ to LAN Firewall*
+
+### Deliverable 6:
+
+<img width="545" height="265" alt="{49C7CF22-DC36-491A-AFF2-80F2A88F8CC7}" src="https://github.com/user-attachments/assets/75ea3f68-7009-45be-a6ed-559b7c7f0154" />
+
+Then try to ssh from `mgmt01` to `web01` with a fake username like this:
+
+<img width="783" height="258" alt="{9FEA4DFC-02D1-4413-8A37-F115BA8A9D22}" src="https://github.com/user-attachments/assets/e6c5c7b8-0634-47d7-9fb7-f6ef7d287417" />
+
+### Deliverable 7:
