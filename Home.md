@@ -12,6 +12,7 @@
 * [LAB 5 Wazuh WAF](LAB-5-Wazuh-WAF)
 * [LAB 6](LAB-6)
 * [LAB 7](LAB-7)
+* [Assessment](Assessment)
 * [LAB 8](LAB-8)
 * [LAB 9](LAB-9)
 * [LAB 10](LAB-10)
