@@ -171,5 +171,9 @@ Back on `traveler`:
 
 <img width="793" height="539" alt="Screenshot 2026-03-22 at 4 33 32 PM" src="https://github.com/user-attachments/assets/2a2ac887-85c7-42a0-a903-ae73b46a84d7" />
 
+5.
+
+#### *nginx wazuh agent*
+
 
 
