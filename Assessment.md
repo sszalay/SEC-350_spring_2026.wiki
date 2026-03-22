@@ -143,4 +143,20 @@ Then create a new named administrator.
 
 <img width="203" height="180" alt="Screenshot 2026-03-22 at 4 10 07 PM" src="https://github.com/user-attachments/assets/def221b0-d83b-4ce5-9c42-b7533b85b32f" />
 
+4.
 
+#### *edge01 port forwarding*
+
+Run these commands:
+
+```
+configure
+set nat destination rule 10 description "HTTP to NGINX"
+set nat destination rule 10 destination port 80
+set nat destination rule 10 inbound-interface name eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+commit
+save
+```
