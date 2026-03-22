@@ -28,3 +28,14 @@ It should look like this:
 
 <img width="922" height="251" alt="Screenshot 2026-03-22 at 2 12 58 PM" src="https://github.com/user-attachments/assets/e1291445-02cb-4ece-8e3c-be53872c35d8" />
 
+Set the default gateway:
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+```
+
+<img width="1097" height="262" alt="image" src="https://github.com/user-attachments/assets/d58c368f-481c-400d-aaa4-8fe82590ac9d" />
