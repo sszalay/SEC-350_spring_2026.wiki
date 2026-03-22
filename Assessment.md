@@ -165,6 +165,11 @@ Heres what it should look like:
 
 <img width="706" height="486" alt="Screenshot 2026-03-22 at 4 30 47 PM" src="https://github.com/user-attachments/assets/247c7a12-e009-4f3b-a6a2-935084cb1b57" />
 
+Back on `traveler`:
+
+### Deliverable 2:
+
+<img width="793" height="539" alt="Screenshot 2026-03-22 at 4 33 32 PM" src="https://github.com/user-attachments/assets/2a2ac887-85c7-42a0-a903-ae73b46a84d7" />
 
 
 
