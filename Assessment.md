@@ -95,3 +95,10 @@ Make sure that `nginx` is cabled to DMZ.
 
 <img width="488" height="235" alt="Screenshot 2026-03-22 at 3 20 49 PM" src="https://github.com/user-attachments/assets/4d08c4a0-50b4-4547-9bb1-b3ead27b0ab1" />
 
+Once logged in run these commands:
+
+```
+sudo adduser scott
+sudo usermod -aG sudo scott
+sudo hostnamectl set-hostname wazuh-scott
+```
