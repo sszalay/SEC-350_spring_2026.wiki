@@ -107,5 +107,11 @@ Next edit the `yaml` file in `/etc/netplan` then run `sudo netplan apply`:
 
 <img width="345" height="230" alt="Screenshot 2026-03-22 at 3 36 38 PM" src="https://github.com/user-attachments/assets/ff60d261-b913-49d7-8e07-8108e1a283d2" />
 
+Next we need to install *nginx* on the server.
 
+```
+sudo apt get update
+sudo apt get upgrade
+sudo apt install nginx
+```
 
