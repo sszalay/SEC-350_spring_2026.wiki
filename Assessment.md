@@ -131,4 +131,12 @@ Make sure that it is cabled to the WAN.
 
 <img width="488" height="114" alt="Screenshot 2026-03-22 at 4 02 45 PM" src="https://github.com/user-attachments/assets/4ed52e4d-83f2-4dc3-85c2-ffa6ba1e8ff7" />
 
+Set networking attributes:
+
+<img width="421" height="467" alt="Screenshot 2026-03-22 at 4 06 31 PM" src="https://github.com/user-attachments/assets/6643567a-8f8d-49f2-9c8a-09c8dbdde6ff" />
+
+Change the hostname:
+
+<img width="382" height="185" alt="Screenshot 2026-03-22 at 4 07 37 PM" src="https://github.com/user-attachments/assets/0b001104-8fca-46cf-984b-0ab73b11115a" />
+
 
