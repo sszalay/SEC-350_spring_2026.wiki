@@ -52,3 +52,14 @@ set service dns forwarding system
 commit
 save
 ```
+
+Next we need to set NAT rules:
+
+```
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface name eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+
+```
