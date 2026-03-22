@@ -115,3 +115,10 @@ sudo apt get upgrade
 sudo apt install nginx
 ```
 
+Next you need to change the default landing page (`/var/www/html`) to a custom html page with the hostname displayed.
+
+<img width="425" height="224" alt="Screenshot 2026-03-22 at 3 55 34 PM" src="https://github.com/user-attachments/assets/41ee8ff2-bbb5-4b7a-b330-717430d9cc88" />
+
+### Deliverable 1:
+
+<img width="555" height="219" alt="Screenshot 2026-03-22 at 3 54 04 PM" src="https://github.com/user-attachments/assets/b16bf5f8-3f81-4338-a527-7e2c9f54b722" />
