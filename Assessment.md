@@ -11,3 +11,7 @@
 Make sure there are network adapters for WAN, LAN, and DMZ.
 
 <img width="611" height="148" alt="Screenshot 2026-03-16 at 10 13 07 AM" src="https://github.com/user-attachments/assets/31e69714-6cc2-48a9-96fe-3122667e7118" />
+
+Set a new hostname:
+
+<img width="672" height="246" alt="Screenshot 2026-03-22 at 1 49 47 PM" src="https://github.com/user-attachments/assets/b854de42-3f0e-41ff-8df3-b8d129caf85e" />
