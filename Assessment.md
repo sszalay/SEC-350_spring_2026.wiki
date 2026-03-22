@@ -127,3 +127,8 @@ Next you need to change the default landing page (`/var/www/html`) to a custom h
 
 #### *Traveler*
 
+Make sure that it is cabled to the WAN.
+
+<img width="488" height="114" alt="Screenshot 2026-03-22 at 4 02 45 PM" src="https://github.com/user-attachments/assets/4ed52e4d-83f2-4dc3-85c2-ffa6ba1e8ff7" />
+
+
