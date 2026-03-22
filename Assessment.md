@@ -26,4 +26,5 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 It should look like this:
 
-<img width="1060" height="339" alt="Screenshot 2026-03-22 at 2 11 15 PM" src="https://github.com/user-attachments/assets/a7dfc49b-4396-4f9d-a1f6-bf54c3ae5e8b" />
+<img width="922" height="251" alt="Screenshot 2026-03-22 at 2 12 58 PM" src="https://github.com/user-attachments/assets/e1291445-02cb-4ece-8e3c-be53872c35d8" />
+
