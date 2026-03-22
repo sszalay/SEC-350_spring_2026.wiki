@@ -72,3 +72,13 @@ set nat source rule 30 outbound-interface name eth0
 set nat source rule 30 source address 172.16.200.0/28
 set nat source rule 30 translation address masquerade
 ```
+
+On `edge01` run these RIP commands for DMZ:
+
+```
+configure
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+commit
+save
+```
