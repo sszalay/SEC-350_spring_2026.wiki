@@ -40,7 +40,7 @@ save
 
 <img width="1097" height="262" alt="image" src="https://github.com/user-attachments/assets/d58c368f-481c-400d-aaa4-8fe82590ac9d" />
 
-Next runn these commands to allow dns for DMZ and LAN:
+Next run these commands to allow dns for DMZ and LAN:
 
 ```
 configure
