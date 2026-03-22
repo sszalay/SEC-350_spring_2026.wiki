@@ -71,6 +71,8 @@ set nat source rule 30 description "NAT FROM MGMT TO WAN"
 set nat source rule 30 outbound-interface name eth0
 set nat source rule 30 source address 172.16.200.0/28
 set nat source rule 30 translation address masquerade
+commit
+save
 ```
 
 On `edge01` run these RIP commands for DMZ:
