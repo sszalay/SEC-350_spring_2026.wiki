@@ -62,4 +62,10 @@ set nat source rule 10 outbound-interface name eth0
 set nat source rule 10 source address 172.16.50.0/29
 set nat source rule 10 translation address masquerade
 
+set nat source rule 20 description "NAT FROM LAN TO DMZ"
+set nat source rule 20 outbound-interface name eth0
+set nat source rule 20 source address 172.16.150.0/24
+set nat source rule 20 translation address masquerade
+
+
 ```
