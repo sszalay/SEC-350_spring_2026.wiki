@@ -79,7 +79,7 @@ On `edge01` run these RIP commands for DMZ:
 
 ```
 configure
-set protocols rip interface eth2
+set protocols rip interface eth1
 set protocols rip network 172.16.50.0/29
 commit
 save
