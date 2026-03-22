@@ -86,3 +86,8 @@ save
 ```
 
 After this I rebooted `fw-mgmt`
+
+2.
+
+#### *nginx*
+
