@@ -17,3 +17,13 @@ Make sure there are network adapters for WAN, LAN, and DMZ.
 Set a new hostname:
 
 <img width="672" height="246" alt="Screenshot 2026-03-22 at 1 49 47 PM" src="https://github.com/user-attachments/assets/b854de42-3f0e-41ff-8df3-b8d129caf85e" />
+
+Now set the IP's and Masks for each interface following this command:
+
+```
+set interfaces ethernet ethX address IPADDRESS/MASK
+```
+
+It should look like this:
+
+<img width="1060" height="339" alt="Screenshot 2026-03-22 at 2 11 15 PM" src="https://github.com/user-attachments/assets/a7dfc49b-4396-4f9d-a1f6-bf54c3ae5e8b" />
