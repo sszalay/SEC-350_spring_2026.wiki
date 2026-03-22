@@ -84,3 +84,5 @@ set protocols rip network 172.16.50.0/29
 commit
 save
 ```
+
+After this I rebooted `fw-mgmt`
