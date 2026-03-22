@@ -139,4 +139,8 @@ Change the hostname:
 
 <img width="382" height="185" alt="Screenshot 2026-03-22 at 4 07 37 PM" src="https://github.com/user-attachments/assets/0b001104-8fca-46cf-984b-0ab73b11115a" />
 
+Then create a new named administrator.
+
+<img width="203" height="180" alt="Screenshot 2026-03-22 at 4 10 07 PM" src="https://github.com/user-attachments/assets/def221b0-d83b-4ce5-9c42-b7533b85b32f" />
+
 
