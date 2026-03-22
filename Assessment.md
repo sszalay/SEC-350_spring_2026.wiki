@@ -67,5 +67,8 @@ set nat source rule 20 outbound-interface name eth0
 set nat source rule 20 source address 172.16.150.0/24
 set nat source rule 20 translation address masquerade
 
-
+set nat source rule 30 description "NAT FROM MGMT TO WAN"
+set nat source rule 30 outbound-interface name eth0
+set nat source rule 30 source address 172.16.200.0/28
+set nat source rule 30 translation address masquerade
 ```
