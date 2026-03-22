@@ -26,7 +26,7 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 It should look like this:
 
-<img width="922" height="251" alt="Screenshot 2026-03-22 at 2 12 58 PM" src="https://github.com/user-attachments/assets/e1291445-02cb-4ece-8e3c-be53872c35d8" />
+<img width="1059" height="292" alt="Screenshot 2026-03-22 at 3 15 08 PM" src="https://github.com/user-attachments/assets/64650588-0e62-4096-b379-326252e1a082" />
 
 Set the default gateway:
 
