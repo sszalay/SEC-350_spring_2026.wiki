@@ -246,3 +246,52 @@ set firewall ipv4 name LAN-to-DMZ rule 1 state established
 commit
 save
 ```
+
+```
+configure
+set firewall ipv4 name LAN-to-WAN default-action drop
+set firewall ipv4 name LAN-to-WAN default-log
+set firewall ipv4 name LAN-to-WAN rule 1 action accept
+set firewall zone WAN from LAN firewall name LAN-to-WAN
+commit
+save
+```
+
+```
+configure
+set firewall ipv4 name WAN-to-LAN default-action drop
+set firewall ipv4 name WAN-to-LAN default-log
+set firewall ipv4 name WAN-to-LAN rule 10 state established
+set firewall ipv4 name WAN-to-LAN rule 10 action accept
+set firewall ipv4 name WAN-to-LAN rule 10 state related
+set firewall zone LAN from WAN firewall name WAN-to-LAN
+commit
+save
+```
+
+```
+configure
+
+set firewall ipv4 name LAN-to-DMZ rule 10 action accept
+set firewall ipv4 name LAN-to-DMZ rule 10 source address 172.16.150.0/24
+set firewall ipv4 name LAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall ipv4 name LAN-to-DMZ rule 10 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 10 destination port 80,443
+
+set firewall ipv4 name LAN-to-DMZ rule 20 action accept
+set firewall ipv4 name LAN-to-DMZ rule 20 source address 172.16.150.10
+set firewall ipv4 name LAN-to-DMZ rule 20 destination address 172.16.50.0/29
+set firewall ipv4 name LAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name LAN-to-DMZ rule 20 protocol tcp
+
+set firewall ipv4 name DMZ-to-LAN rule 1 action accept
+set firewall ipv4 name DMZ-to-LAN rule 1 state established
+set firewall ipv4 name DMZ-to-LAN rule 1 state related
+
+commit
+save
+```
+
+```
+
+```
