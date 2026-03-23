@@ -190,4 +190,59 @@ save
 ```
 
 ```
+configure
+set firewall ipv4 name WAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-WAN default-action drop
+set firewall ipv4 name WAN-to-DMZ default-log 
+set firewall ipv4 name DMZ-to-WAN default-log
+set firewall zone WAN from DMZ firewall name DMZ-to-WAN 
+set firewall zone DMZ from WAN firewall name WAN-to-DMZ 
+commit
+save
+```
+
+```
+configure
+set firewall ipv4 name WAN-to-DMZ rule 10 action accept
+set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80
+set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp
+set firewall ipv4 name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+set firewall ipv4 name WAN-to-DMZ rule 1 action accept
+set firewall ipv4 name WAN-to-DMZ rule 1 state established
+commit
+save
+```
+
+```
+configure
+set firewall ipv4 name DMZ-to-WAN rule 1 action accept
+set firewall ipv4 name DMZ-to-WAN rule 1 state established
+commit
+save
+```
+
+```
+configure
+set firewall ipv4 name LAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-LAN default-action drop
+set firewall ipv4 name LAN-to-DMZ default-log
+set firewall ipv4 name DMZ-to-LAN default-log
+set firewall zone LAN from DMZ firewall name DMZ-to-LAN
+set firewall zone DMZ from LAN firewall name LAN-to-DMZ
+commit
+save
+```
+
+```
+configure
+set firewall ipv4 name DMZ-to-LAN rule 10 action accept
+set firewall ipv4 name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall ipv4 name DMZ-to-LAN rule 10 destination port 1514,1515
+set firewall ipv4 name DMZ-to-LAN rule 10 description "Wazuh agent comms with Wazuh server"
+set firewall ipv4 name DMZ-to-LAN rule 10 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 1 action accept
+set firewall ipv4 name LAN-to-DMZ rule 1 state established
+commit
+save
 ```
