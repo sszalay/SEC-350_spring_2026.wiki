@@ -175,5 +175,7 @@ Back on `traveler`:
 
 #### *nginx wazuh agent*
 
+Having problems with wazuh agent not appearing:
+
 
 
