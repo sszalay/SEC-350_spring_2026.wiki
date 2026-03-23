@@ -204,8 +204,8 @@ save
 ```
 configure
 set firewall ipv4 name WAN-to-DMZ rule 10 action accept
-set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.3
-set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80
+set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.0/29
+set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80,22
 set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp
 set firewall ipv4 name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
 set firewall ipv4 name WAN-to-DMZ rule 1 action accept
