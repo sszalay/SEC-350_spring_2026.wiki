@@ -306,6 +306,10 @@ save
 
 Make sure the dhcp box is on the LAN then set up the box like usual.
 
+Netplan for dhcp server:
+
+<img width="315" height="168" alt="Screenshot 2026-04-12 at 11 49 55 PM" src="https://github.com/user-attachments/assets/6648cef0-2613-4574-8334-b71be757d04a" />
+
 ### Deliverable 6:
 
 
