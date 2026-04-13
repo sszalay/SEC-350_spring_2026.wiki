@@ -319,6 +319,11 @@ Next `cd /etc/default` then `sudo vi isc-dhcp-server` add the interface.
 
 <img width="144" height="51" alt="Screenshot 2026-04-12 at 11 56 00 PM" src="https://github.com/user-attachments/assets/b59838f0-b5c7-4d68-bcfd-3331f8d6f225" />
 
+Then do `sudo vi /etc/dhcp/dhcpd.conf`
+
+<img width="311" height="374" alt="Screenshot 2026-04-13 at 12 09 09 AM" src="https://github.com/user-attachments/assets/5ad8bfb5-8bdb-488d-a6c9-985ae575764e" />
+
+
 ### Deliverable 6:
 
 
