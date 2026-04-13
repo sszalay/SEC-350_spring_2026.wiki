@@ -343,3 +343,6 @@ ipconfig /all
 
 <img width="442" height="294" alt="Screenshot 2026-04-13 at 12 17 16 AM" src="https://github.com/user-attachments/assets/e90eb64e-77ab-4da2-ab2c-ae455f2c5a97" />
 
+### Deliverable 7:
+
+
