@@ -345,4 +345,9 @@ ipconfig /all
 
 ### Deliverable 7:
 
+### Deliverable 8:
+
+### Deliverable 9:
+
+<img width="363" height="330" alt="Screenshot 2026-04-13 at 2 02 29 AM" src="https://github.com/user-attachments/assets/3a996402-d378-4ee3-baf8-1e0a1e62149d" />
 
