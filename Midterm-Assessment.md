@@ -323,7 +323,23 @@ Then do `sudo vi /etc/dhcp/dhcpd.conf`
 
 <img width="311" height="374" alt="Screenshot 2026-04-13 at 12 09 09 AM" src="https://github.com/user-attachments/assets/5ad8bfb5-8bdb-488d-a6c9-985ae575764e" />
 
+Then make sure to run these commands:
+
+```
+sudo systemctl start isc-dhcp-server
+sudo systemctl enable isc-dhcp-server
+sudo systemctl stauts isc-dhcp-server
+```
+
+Then on `wks01` run:
+
+```
+ipconfig /release
+ipconfig /renew
+ipconfig /all
+```
 
 ### Deliverable 6:
 
+<img width="442" height="294" alt="Screenshot 2026-04-13 at 12 17 16 AM" src="https://github.com/user-attachments/assets/e90eb64e-77ab-4da2-ab2c-ae455f2c5a97" />
 
