@@ -315,6 +315,11 @@ Now we can install dhcp with command:
 ```
 sudo apt install isc-dhcp-server -y
 ```
+Next `cd /etc/default` then `sudo vi isc-dhcp-server` add the interface.
+
+<img width="144" height="51" alt="Screenshot 2026-04-12 at 11 56 00 PM" src="https://github.com/user-attachments/assets/b59838f0-b5c7-4d68-bcfd-3331f8d6f225" />
+
+
 
 ### Deliverable 6:
 
