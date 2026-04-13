@@ -302,6 +302,10 @@ save
 
 <img width="931" height="397" alt="Screenshot 2026-04-12 at 11 23 21 PM" src="https://github.com/user-attachments/assets/6db33e88-bfdf-4881-97e8-367a106b9b17" />
 
+#### *dhcp*
+
+Make sure the dhcp box is on the LAN then set up the box like usual.
+
 ### Deliverable 6:
 
 
