@@ -349,6 +349,8 @@ ipconfig /all
 
 ### Deliverable 7:
 
+<img width="1146" height="526" alt="Screenshot 2026-04-13 at 3 17 14 AM" src="https://github.com/user-attachments/assets/cb79ae0e-0133-492a-a5e2-e1aec31091c6" />
+
 ### Deliverable 8:
 
 ### Deliverable 9:
