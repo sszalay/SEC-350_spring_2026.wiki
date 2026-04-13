@@ -353,6 +353,10 @@ ipconfig /all
 
 ### Deliverable 8:
 
+Couldn't get it to work with `traveler`, but works with `mgmt01`.
+
+<img width="701" height="680" alt="Screenshot 2026-04-13 at 5 16 44 AM" src="https://github.com/user-attachments/assets/be240172-5ad0-44ac-9d3d-244b4af3c25d" />
+
 ### Deliverable 9:
 
 <img width="363" height="330" alt="Screenshot 2026-04-13 at 2 02 29 AM" src="https://github.com/user-attachments/assets/3a996402-d378-4ee3-baf8-1e0a1e62149d" />
